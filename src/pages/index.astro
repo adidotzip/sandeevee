@@ -1,6 +1,7 @@
 ---
 import Base from "../layouts/Base.astro";
 import { site } from "../data/site";
+import ArtCarousel from "../components/ArtCarousel.svelte";
 ---
 <Base>
 <main class="page">
@@ -23,7 +24,7 @@ import { site } from "../data/site";
   </section>
   <section class="gallery-section" id="art">
     <h2>Some things I've made <span>♡</span></h2>
-    <div class="gallery">{site.artwork.map(art=><button class="art" data-src={art.src} data-title={art.title} aria-label={"Preview "+art.title}><img src={art.src} alt={art.title} loading="lazy"/></button>)}</div>
+    <ArtCarousel artwork={site.artwork} client:visible />
   </section>
   <section class="videos" id="videos">
     <h2>Animations <a href="https://www.youtube.com/@sandvee/videos" target="_blank" rel="noreferrer">See all on YouTube ↗</a></h2>
@@ -33,7 +34,7 @@ import { site } from "../data/site";
 </main>
 <div class="preview" id="preview" role="dialog" aria-modal="true" aria-label="Artwork preview"><button id="close" aria-label="Close preview"><kubai-icon name="x" size="22"></kubai-icon></button><img id="preview-image" alt=""/></div>
 <script>
-const preview=document.querySelector('#preview'),previewImage=document.querySelector('#preview-image');
+const preview=document.querySelector('#preview'),previewImage=document.querySelector('#preview-image');window.addEventListener('art-preview',event=>{const art=event.detail;previewImage.src=art.src;previewImage.alt=art.title;preview.classList.add('open')});
 document.querySelectorAll('.art').forEach(item=>item.addEventListener('click',()=>{previewImage.src=item.dataset.src;previewImage.alt=item.dataset.title;preview.classList.add('open')}));
 document.querySelector('#close').addEventListener('click',()=>preview.classList.remove('open'));preview.addEventListener('click',e=>{if(e.target===preview)preview.classList.remove('open')});document.addEventListener('keydown',e=>{if(e.key==='Escape')preview.classList.remove('open')});
 const grid=document.querySelector('#video-grid');
