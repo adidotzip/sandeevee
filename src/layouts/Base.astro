@@ -1,0 +1,14 @@
+---
+const { title = "sandeevee — artist & animator", description = "A soft little corner for the art, animation and characters of sandeevee." } = Astro.props;
+---
+<!doctype html>
+<html lang="en"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#fff9f3"/><meta name="description" content={description}/>
+<link rel="icon" href="/assets/Favicon/IMG_4100.png"/><link rel="apple-touch-icon" href="/assets/Favicon/IMG_4100.png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"/>
+<script type="module" src="https://cdn.jsdelivr.net/npm/kubai-icons@0/dist/cdn/element.js"></script><title>{title}</title></head><body><slot/></body></html>
+<style is:global>
+@font-face{font-family:Allo;src:url('/assets/Allo/AlloVariable-Round100.woff2') format('woff2');font-weight:100 900;font-display:swap}
+:root{font-family:Allo,'DM Sans',sans-serif;color:#3a3544;background:#fff9f3;font-synthesis:none;text-rendering:optimizeLegibility;--ink:#3a3544;--muted:#807989;--line:#e9e0e8;--pink:#f8dce5;--lilac:#e8e0fb;--mint:#dff1e7;--butter:#f8edc9;--peach:#f8e3d5;--white:#fffdfb;--radius:28px}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;min-width:320px}a{color:inherit;text-decoration:none}button{font:inherit;color:inherit}.wrap{width:min(1120px,90%);margin-inline:auto}.eyebrow{font-size:11px;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted);font-weight:700}.soft-button{display:inline-flex;align-items:center;gap:10px;padding:13px 19px;border-radius:999px;background:var(--ink);color:white;font-size:13px;font-weight:700;transition:transform .22s,box-shadow .22s}.soft-button:hover{transform:translateY(-2px);box-shadow:0 8px 20px #3a35441a}.soft-button.light{background:var(--white);color:var(--ink);border:1px solid var(--line)}kubai-icon{vertical-align:middle}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+</style>
