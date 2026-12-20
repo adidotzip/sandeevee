@@ -1,5 +1,14 @@
 <script lang="ts">
+  import { onMount } from "svelte";
   import { Carousel, CarouselItem } from "noph-ui";
+
+  let scroller: HTMLDivElement;
+
+  onMount(() => {
+    if (scroller && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      scroller.style.scrollBehavior = "smooth";
+    }
+  });
 
   export let artwork: { src: string; title: string; kind?: string }[] = [];
 </script>
@@ -12,6 +21,7 @@
       orientation="horizontal"
       snap={false}
       role="region"
+      bind:scroller={scroller}
     >
       {#each artwork as art (art.title)}
         <CarouselItem
