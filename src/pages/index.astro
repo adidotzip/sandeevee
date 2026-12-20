@@ -2,6 +2,7 @@
 import Base from "../layouts/Base.astro";
 import { site } from "../data/site";
 import ArtCarousel from "../components/ArtCarousel.svelte";
+import ScrollChoreography from "../components/ScrollChoreography.svelte";
 ---
 <Base>
 <main class="page">
@@ -10,6 +11,7 @@ import ArtCarousel from "../components/ArtCarousel.svelte";
     <div class="banner-fade"></div>
     <canvas id="dither" aria-hidden="true"></canvas>
   </section>
+  <ScrollChoreography artwork={site.artwork} client:visible />
   <section class="intro">
     <img class="avatar" src="/assets/pfp/IMG_3878.png" alt="sandeevee's avatar" />
     <div class="intro-copy">
