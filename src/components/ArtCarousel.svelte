@@ -30,6 +30,7 @@
           aria-label={art.title}
           image={art.src}
           onclick={() => window.dispatchEvent(new CustomEvent("art-preview", { detail: art }))}
+          --np-carousel-item-container-shape="20px"
         />
       {/each}
     </Carousel>
