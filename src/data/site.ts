@@ -8,7 +8,7 @@ export const site = {
   {name:"TikTok",icon:"music-2",url:"https://www.tiktok.com/@sandv33"},
   {name:"Toyhouse",icon:"users",url:"https://toyhou.se/Sandvee"},
   {name:"Art Fight",icon:"swords",url:"https://artfight.net/~Sandvee"},
-  {name:"Roblox",icon:"gamepad-2",url:"https://www.roblox.com/games/6273536363/Syasyahijs-Place"}
+  {name:"Roblox",icon:"gamepad-2",url:"https://www.roblox.com/users/2311865232/profile"}
  ],
  commissionLinks: [
   {name:"Art Commissions",description:"Prices, examples & options",url:"https://sandveescommissions.carrd.co/"},
