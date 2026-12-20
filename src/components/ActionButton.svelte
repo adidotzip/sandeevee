@@ -4,12 +4,6 @@
   export let href: string;
 </script>
 
-<Button variant="filled" onclick={() => window.open(href, "_blank", "noopener,noreferrer")}>
+<Button variant="filled" {href} target="_blank" rel="noreferrer">
   <slot />
 </Button>
-
-<style>
-  :global(button) {
-    font-family: inherit;
-  }
-</style>
