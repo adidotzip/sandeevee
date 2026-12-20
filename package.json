@@ -8,8 +8,8 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^5.16.0",
-    "@astrojs/svelte": "^7.0.0",
+    "astro": "^6.2.1",
+    "@astrojs/svelte": "^7.2.5",
     "svelte": "^5.0.0",
     "m3-svelte": "^7.0.0",
     "noph-ui": "latest"
