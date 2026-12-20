@@ -3,12 +3,12 @@ export const site = {
  tagline: "little worlds, big feelings",
  bio: "Animator, digital artist and character enthusiast. I make animation memes, original characters, and tiny stories that move.",
  socials: [
-  {name:"Discord",icon:"message-circle",url:"https://discord.com/users/887176294561902633"},
-  {name:"YouTube",icon:"youtube",url:"https://www.youtube.com/@sandvee"},
-  {name:"TikTok",icon:"music-2",url:"https://www.tiktok.com/@sandv33"},
-  {name:"Toyhouse",icon:"users",url:"https://toyhou.se/Sandvee"},
-  {name:"Art Fight",icon:"swords",url:"https://artfight.net/~Sandvee"},
-  {name:"Roblox",icon:"gamepad-2",url:"https://www.roblox.com/users/2311865232/profile"}
+  {name:"Discord",icon:"message-circle",brandIcon:"discord",url:"https://discord.com/users/887176294561902633"},
+  {name:"YouTube",icon:"youtube",brandIcon:"youtube",url:"https://www.youtube.com/@sandvee"},
+  {name:"TikTok",icon:"music-2",brandIcon:"tiktok",url:"https://www.tiktok.com/@sandv33"},
+  {name:"Toyhouse",icon:"users",brandIcon:"toyhouse",url:"https://toyhou.se/Sandvee"},
+  {name:"Art Fight",icon:"swords",brandIcon:"artfight",url:"https://artfight.net/~Sandvee"},
+  {name:"Roblox",icon:"gamepad-2",brandIcon:"roblox",url:"https://www.roblox.com/users/2311865232/profile"}
  ],
  commissionLinks: [
   {name:"Art Commissions",description:"Prices, examples & options",url:"https://sandveescommissions.carrd.co/"},
