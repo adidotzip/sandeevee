@@ -4,7 +4,7 @@
 </script>
 
 <div class="art-shelf">
-  <div class="carousel-frame">
+  <div class="carousel-frame" data-lenis-prevent>
     <Carousel label="Sandeevee artwork" variant="uncontained">
       {#each artwork as art (art.title)}
         <CarouselItem type="button" label={null} aria-label={art.title} image={art.src} onclick={() => window.dispatchEvent(new CustomEvent("art-preview", { detail: art }))} />
