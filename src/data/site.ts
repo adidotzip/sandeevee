@@ -1,14 +1,20 @@
 export const site = {
- name: "sandeevee",
- tagline: "little worlds, big feelings ✳",
+ name: "sandveevee",
+ tagline: "little worlds, big feelings",
  bio: "Animator, digital artist and character enthusiast. I make animation memes, original characters, and tiny stories that move.",
  socials: [
+  {name:"Discord",icon:"message-circle",url:"https://discord.com/users/887176294561902633"},
   {name:"YouTube",icon:"youtube",url:"https://www.youtube.com/@sandvee"},
-  {name:"Discord",icon:"message-circle",url:"https://discord.com/users/sandeevee"},
-  {name:"Instagram",icon:"instagram",url:"https://instagram.com/"},
-  {name:"TikTok",icon:"music-2",url:"https://www.tiktok.com/"},
-  {name:"X / Twitter",icon:"twitter",url:"https://x.com/"},
-  {name:"Spotify",icon:"spotify",url:"https://open.spotify.com/"}
+  {name:"TikTok",icon:"music-2",url:"https://www.tiktok.com/@sandv33"},
+  {name:"Toyhouse",icon:"users",url:"https://toyhou.se/Sandvee"},
+  {name:"Art Fight",icon:"swords",url:"https://artfight.net/~Sandvee"},
+  {name:"Roblox",icon:"gamepad-2",url:"https://www.roblox.com/games/6273536363/Syasyahijs-Place"}
+ ],
+ commissionLinks: [
+  {name:"Art Commissions",description:"Prices, examples & options",url:"https://sandveescommissions.carrd.co/"},
+  {name:"Animation Commissions",description:"Animation pricing and examples",url:"https://sandveescommissions.carrd.co/"},
+  {name:"Commission Terms of Service",description:"Please read before commissioning",url:"https://sandveescommissions.carrd.co/"},
+  {name:"Commission / Contact",description:"Get in touch on Discord",url:"https://discord.com/users/887176294561902633"}
  ],
  artwork: [
   {src:"/assets/show/IMG_3177.png",title:"Character study",kind:"Digital art",size:"feature"},
