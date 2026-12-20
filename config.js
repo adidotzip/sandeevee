@@ -10,23 +10,14 @@ export const artist = {
     { name: "Spotify", icon: "spotify", url: "https://open.spotify.com/" }
   ],
   artwork: [
-    { src: "assets/show/art-01.png", title: "Character study", type: "Digital art", size: "large" },
-    { src: "assets/show/art-02.png", title: "Original character", type: "OC artwork", size: "tall" },
-    { src: "assets/gif/animation-01.gif", title: "A little movement", type: "Animation", size: "wide" },
-    { src: "assets/show/art-03.png", title: "Color & shape", type: "Illustration", size: "small" },
-    { src: "assets/show/art-04.png", title: "Another universe", type: "Digital art", size: "small" },
-    { src: "assets/gif/animation-02.gif", title: "Loop study", type: "Animation", size: "wide" }
+    { src: "assets/show/IMG_3177.png", title: "Character study", type: "Digital art", size: "large" },
+    { src: "assets/show/IMG_3840.png", title: "Original character", type: "OC artwork", size: "tall" },
+    { src: "assets/gif/IMG_4093.gif", title: "A little movement", type: "Animation", size: "wide" },
+    { src: "assets/show/IMG_3841.png", title: "Color & shape", type: "Illustration", size: "small" },
+    { src: "assets/show/IMG_3964.png", title: "Another universe", type: "Digital art", size: "small" },
+    { src: "assets/gif/IMG_4094.gif", title: "Loop study", type: "Animation", size: "wide" },
+    { src: "assets/show/IMG_4085.png", title: "Character art", type: "Digital art", size: "small" },
+    { src: "assets/gif/IMG_4095.gif", title: "Motion sketch", type: "Animation", size: "small" }
   ],
-  videos: [
-    { id: "VIDEO_ID_1", title: "Latest animation", date: "New on YouTube" },
-    { id: "VIDEO_ID_2", title: "Animation meme", date: "From the channel" },
-    { id: "VIDEO_ID_3", title: "Original character animation", date: "From the channel" },
-    { id: "VIDEO_ID_4", title: "YCH animation", date: "From the channel" },
-    { id: "VIDEO_ID_5", title: "Animation short", date: "From the channel" },
-    { id: "VIDEO_ID_6", title: "Character showcase", date: "From the channel" },
-    { id: "VIDEO_ID_7", title: "Art & animation", date: "From the channel" },
-    { id: "VIDEO_ID_8", title: "A little story", date: "From the channel" },
-    { id: "VIDEO_ID_9", title: "Livestream highlight", date: "From the channel" },
-    { id: "VIDEO_ID_10", title: "More from sandeevee", date: "From the channel" }
-  ]
+  videos: []
 };
