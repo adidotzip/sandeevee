@@ -1,19 +1,22 @@
-# sandeevee — Artist Portfolio
+# sandeevee · Astro portfolio
 
-A responsive portfolio and showcase for sandeevee, built with HTML, CSS and JavaScript. Includes a featured artwork/GIF gallery, Kubai Icons, social links, a 10-video YouTube carousel with inline embeds, and a subtle animated canvas dither layer.
+A soft-color, responsive artist portfolio for sandeevee built with Astro. It features a pastel editorial landing page, the bundled Allo typeface, artist assets, a featured artwork/GIF bento gallery, Kubai Icons, a YouTube video carousel with inline embeds, and a subtle animated dither accent.
 
-## Run locally
+## Development
 
-Open index.html in a browser or use a local static server. No build step required.
+- `npm install`
+- `npm run dev`
+- `npm run build`
+- `npm run preview`
 
-## Update content
+## Content
 
-Edit config.js to change social URLs, artwork paths, gallery captions, and optional video entries. Recent YouTube uploads are fetched from the channel feed at runtime, with editable fallback cards if the feed request fails.
+Edit `src/data/site.ts` to update the artist bio, social links, gallery artwork and captions. Asset files are copied into `public/assets/` for Astro's static output. Replace social placeholder links with the artist's actual profiles. YouTube videos load from the `@sandvee` feed through RSS2JSON; fallback cards link to the channel if the feed is unavailable.
 
-Assets are wired from the repository's assets/Allo, assets/Favicon, assets/Logo, assets/pfp, assets/show and assets/gif directories.
+## Deploy
 
-Some social profile URLs besides YouTube and Discord are placeholders and should be replaced with the artist's actual links.
+Astro's default static build outputs to `dist/`. Suitable for Vercel or GitHub Pages.
 
 ## Icons
 
-Kubai Icons web component loaded from the official CDN. Docs: https://icons.kubai.design/docs/guides/no-build/
+Kubai Icons web component: https://icons.kubai.design/docs/guides/no-build/
