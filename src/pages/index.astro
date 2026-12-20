@@ -4,7 +4,8 @@ import { site } from "../data/site";
 import ArtCarousel from "../components/ArtCarousel.svelte";
 ---
 <Base>
-<main class="page">\n  
+<main class="page">
+  
   <section class="banner" aria-label="Sandeevee's artwork banner">
     <img src="/assets/pfp/banner/IMG_4099.gif" alt="" />
     <div class="banner-fade"></div>
@@ -23,7 +24,8 @@ import ArtCarousel from "../components/ArtCarousel.svelte";
   <section class="gallery-section" id="art">
     <h2>Some things I've made <kubai-icon name="heart" size="18"></kubai-icon></h2>
     <ArtCarousel artwork={site.artwork} client:visible />
-  </section>\n  <section class="commission-section" id="commissions">
+  </section>
+  <section class="commission-section" id="commissions">
     <h2>Commissions</h2>
     <p class="commission-rules"><strong>For all art commissions:</strong> Render / shading +2 CHF · Add another character +5 CHF</p>
     <div class="commission-grid">
