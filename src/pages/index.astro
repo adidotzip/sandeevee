@@ -18,7 +18,7 @@ import ActionButton from "../components/ActionButton.svelte";
       <h1>Hey, I'm <span>sandeevee</span></h1>
       <p>{site.bio}</p>
       <div class="links">
-        {site.socials.map(s => <a href={s.url} target="_blank" rel="noreferrer"><span class="material-symbols-rounded social-icon" aria-hidden="true">favorite</span><span>{s.name}</span><span class="material-symbols-rounded " aria-hidden="true">open_in_new</span></a>)}
+        {site.socials.map(s => <a href={s.url} target="_blank" rel="noreferrer"><span class="material-symbols-rounded social-icon" aria-hidden="true">{s.icon === "message-circle" ? "forum" : s.icon === "youtube" ? "smart_display" : s.icon === "music-2" ? "music_note" : s.icon === "users" ? "home" : s.icon === "swords" ? "swords" : "sports_esports"}</span><span>{s.name}</span><span class="material-symbols-rounded " aria-hidden="true">open_in_new</span></a>)}
       </div>
     </div>
   </section>
@@ -57,7 +57,7 @@ import ActionButton from "../components/ActionButton.svelte";
     <h2>Animations <a href="https://www.youtube.com/@sandvee/videos" target="_blank" rel="noreferrer">See all on YouTube <span class="material-symbols-rounded " aria-hidden="true">open_in_new</span></a></h2>
     <div class="video-grid" id="video-grid"><a class="video" href="https://www.youtube.com/@sandvee/videos" target="_blank" rel="noreferrer"><img src="/assets/pfp/banner/IMG_4099.gif" alt="Visit Sandeevee's animation channel"/><span>Watch my animations <span class="material-symbols-rounded " aria-hidden="true">open_in_new</span></span></a></div>
   </section>
-  <footer><span>sandeevee </span><span>made with love & pixels <span class="material-symbols-rounded " aria-hidden="true">favorite</span></span></footer>
+  <footer><span>sandeevee</span><span>Made with love by Adi <span class="material-symbols-rounded" aria-hidden="true">favorite</span></span></footer>
 </main>
 <div class="preview" id="preview" role="dialog" aria-modal="true" aria-label="Artwork preview"><button id="close" aria-label="Close preview"><span class="material-symbols-rounded " aria-hidden="true">close</span></button><img id="preview-image" alt=""/></div>
 <script>
