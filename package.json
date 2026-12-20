@@ -16,5 +16,10 @@
   },
   "devDependencies": {
     "vite-plugin-functions-mixins": "latest"
+  },
+  "overrides": {
+    "vite-plugin-functions-mixins": {
+      "vite": "$vite"
+    }
   }
 }
